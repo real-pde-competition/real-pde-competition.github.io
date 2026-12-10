@@ -1545,6 +1545,9 @@ section[id] { scroll-margin-top: 76px; }
    RESULTS PAGE (results.html) and its entry points
    ======================================== */
 .hero-results-btn { min-width: 270px; justify-content: center; }
+/* Secondary hero button (NeurIPS session page): opaque so it reads over the particle canvas */
+.hero-actions .btn-outline { background: #fff; border-color: var(--carbon); color: var(--carbon); }
+.hero-actions .btn-outline:hover { background: var(--lavender-light); border-color: var(--carbon); color: var(--carbon); }
 
 .nav-links a[aria-current="page"] { color: var(--carbon); }
 .nav-links a[aria-current="page"]::after { transform: scaleX(1); }
