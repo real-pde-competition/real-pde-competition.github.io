@@ -992,7 +992,7 @@ html.nav-open, html.nav-open body { overflow: hidden; }
    FOOTER
    ======================================== */
 /* Lab badge — organizers attribution */
-.lab-badge-row { display: flex; justify-content: center; margin-top: 48px; }
+.lab-badge-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; margin-top: 48px; }
 .lab-badge {
   display: inline-flex; align-items: center; gap: 12px;
   padding: 10px 24px 10px 12px;
@@ -1545,6 +1545,13 @@ section[id] { scroll-margin-top: 76px; }
    RESULTS PAGE (results.html) and its entry points
    ======================================== */
 .hero-results-btn { min-width: 270px; justify-content: center; }
+/* Prize sponsor (Uniforce AI), original blue logo as supplied */
+.sponsor-row { display: flex; justify-content: center; margin-top: 40px; }
+.sponsor-logo { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; text-decoration: none; }
+.sponsor-logo:hover { text-decoration: none; }
+.sponsor-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--slate); }
+.sponsor-logo img { height: 52px; width: auto; display: block; transition: transform 0.2s ease; }
+.sponsor-logo:hover img { transform: translateY(-2px); }
 /* Secondary hero button (NeurIPS session page): opaque so it reads over the particle canvas */
 .hero-actions .btn-outline { background: #fff; border-color: var(--carbon); color: var(--carbon); }
 .hero-actions .btn-outline:hover { background: var(--lavender-light); border-color: var(--carbon); color: var(--carbon); }
